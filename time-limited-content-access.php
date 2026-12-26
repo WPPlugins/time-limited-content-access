@@ -3,11 +3,11 @@
 Plugin Name: Time-Limited Content Access
 Plugin URI: https://profiles.wordpress.org/usamakhalid14/
 Description: Show or hide content based on a date/time range using a simple shortcode.
-Version: 1.0
+Version: 1.0.1
 Requires at least: 5.0
 Requires PHP: 7.4
 Author: Usama Khalid
-Author URI: https://www.linkedin.com/in/usama-khalid-84677720b/
+Author URI: https://usamatechsolutions.com/
 License: GPL-2.0+
 License URI: https://opensource.org/licenses/GPL-2.0
 Text Domain: time-limited-content-access

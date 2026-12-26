@@ -1,8 +1,8 @@
 === Time-Limited Content Access ===
 Contributors: usamakhalid14
 Tags: time, content visibility, conditional content, scheduled content, shortcode
-Tested up to: 6.9
-Stable tag: 1.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 License: GPL-2.0+
 License URI: https://opensource.org/licenses/GPL-2.0
 Text Domain: time-limited-content-access
@@ -68,7 +68,18 @@ Currently, each shortcode supports a single start and end range. You can use mul
 2. Screenshot 2: Shows multiple instances of the shortcode used on a single post/page for events, offers, or announcements.
 3. Screenshot 3: Displays the plugin’s tutorial/help section within the WordPress dashboard.
 
+== Upgrade Notice ==
+
+= 1.0.1 =
+* Compatibility update for WordPress 7.0.
+
+= 1.0 =
+* Initial release.
+
 == Changelog ==
+
+= 1.0.1 =
+* Compatibility update for WordPress 7.0.
 
 = 1.0 =
 * Initial release.
